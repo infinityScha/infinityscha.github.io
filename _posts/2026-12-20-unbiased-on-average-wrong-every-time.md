@@ -62,7 +62,7 @@ Here is the method at work. Cyan dashes mark the planted ramp; green and red are
 
 <video src="{{ '/images/interface/video1.mp4' | relative_url }}" poster="{{ '/images/interface/video1-poster.jpg' | relative_url }}" autoplay loop muted playsinline preload="none"></video>
 
-<p class="meta" style="margin:-14px 0 22px">Amber and violet dots are the two kinds of particle, coloured by the side the network assigned. Cyan dashes: the planted ramp. Green and red: the lines the method found. Sped up 2×.</p>
+<p class="meta" style="margin:-14px 0 22px">Amber and violet dots are the two kinds of particle, coloured by the side the network assigned. Cyan dashes: the planted ramp. Green and red: the lines the method found.</p>
 
 ### Where the error came from
 
