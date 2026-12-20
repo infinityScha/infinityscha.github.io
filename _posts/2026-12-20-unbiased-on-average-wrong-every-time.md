@@ -58,11 +58,11 @@ You can see this in the share of each kind of particle against distance from the
 
 The planted profile on the left is a clean step. Around the found line, on the right, the share of D dips from 0.23 to 0.17 about four molecules before the line and overshoots from 0.61 to 0.68 about four molecules after it. Those are the clumps the line chased, averaged over the run. The step itself is about twice as wide as the planted one.
 
-Here is the method at work. Blue dashes mark the planted ramp; green and red are the lines the method found. Watch how much they wiggle.
+Here is the method at work. Cyan dashes mark the planted ramp; green and red are the lines the method found. Watch how much they wiggle.
 
 <video src="{{ '/images/interface/video1.mp4' | relative_url }}" poster="{{ '/images/interface/video1-poster.jpg' | relative_url }}" autoplay loop muted playsinline preload="none"></video>
 
-<p class="meta" style="margin:-14px 0 22px">Dots are coloured by the side the network assigned. Sped up 2×.</p>
+<p class="meta" style="margin:-14px 0 22px">Amber and violet dots are the two kinds of particle, coloured by the side the network assigned. Cyan dashes: the planted ramp. Green and red: the lines the method found. Sped up 2×.</p>
 
 ### Where the error came from
 
